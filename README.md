@@ -6,7 +6,7 @@ The file structure includes tgbot.py, which is the main bot script, and task.txt
 
 The bot understands several commands. "Hello" shows a greeting and your current task list. "/help" displays all available commands. "Add" allows you to add a new task. "Delete" removes a task. "Cancel" marks a task as completed. "Show" displays the entire task list.
 
-To install and run the bot, first install the dependency pyTelegramBotAPI with "pip install pyTelegramBotAPI". Then replace the placeholder in tgbot.py with your Telegram Bot API token and add your Telegram user ID to the ALLOWED_USERS list. After that, run the bot with "python tgbot.py".
+Replace the placeholder in tgbot.py with your Telegram Bot API token and add your Telegram user ID to the ALLOWED_USERS list. After that, run the bot with "python tgbot.py".
 
 When started, the bot loads existing tasks from task.txt. A background thread checks the current time every minute. If a task is scheduled for the current time and is not yet completed, the bot sends a reminder message. All changes such as adding, deleting, and marking tasks are saved to task.txt.
 
